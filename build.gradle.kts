@@ -1,8 +1,8 @@
 import org.jetbrains.kotlin.gradle.dsl.JvmTarget
 
 plugins {
-    kotlin("jvm") version "2.4.21"
-    kotlin("plugin.serialization") version "2.4.21"
+    kotlin("jvm") version "2.5.0"
+    kotlin("plugin.serialization") version "2.5.0"
     id("com.gradleup.shadow") version "9.6.1"
     id("org.jetbrains.kotlinx.kover") version "0.9.11"
     application
@@ -15,7 +15,7 @@ version = providers.gradleProperty("releaseVersion").getOrElse("0.0.0-dev")
 repositories { mavenCentral() }
 
 dependencies {
-    implementation("io.modelcontextprotocol:kotlin-sdk-server:0.16.0")
+    implementation("io.modelcontextprotocol:kotlin-sdk-server:0.17.0")
     implementation("org.jetbrains.kotlinx:kotlinx-serialization-json:1.13.0")
     implementation("org.jetbrains.kotlinx:kotlinx-coroutines-core:1.11.0")
     implementation("org.jetbrains.kotlinx:kotlinx-io-core:0.9.3")
